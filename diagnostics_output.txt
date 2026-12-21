@@ -1,0 +1,159 @@
+C:\Users\chini>ipconfig
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Local Area Connection* 8:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   IPv4 Address. . . . . . . . . . . : 192.168.137.10
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\chini>ipconfig /all
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : nitishkumar
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : D4-93-90-44-99-57
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 8:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : B0-47-E9-77-91-F7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : B2-47-E9-77-91-F6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX101
+   Physical Address. . . . . . . . . : B0-47-E9-77-91-F6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 192.168.137.10(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Monday, December 21, 2026 9:17:19 AM
+   Lease Expires . . . . . . . . . . : Monday, December 28, 2026 9:17:19 AM
+   Default Gateway . . . . . . . . . : 192.168.137.1
+   DHCP Server . . . . . . . . . . . : 192.168.137.1
+   DNS Servers . . . . . . . . . . . : 192.168.137.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : B0-47-E9-77-91-FA
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\chini>ping 127.0.0.1
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\chini>ping 192.168.1.1
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\chini>ping 8.8.8.8
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=208ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=164ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=30ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=144ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 30ms, Maximum = 208ms, Average = 136ms
+
+C:\Users\chini>nslookup google.com
+Server:  lucky.mshome.net
+Address:  192.168.137.1
+
+Name:    google.com
+Addresses:  2404:6800:4000:101f::64
+	  2404:6800:4000:101f::65
+	  2404:6800:4000:101f::71
+	  2404:6800:4000:101f::66
+	  192.178.174.139
+	  192.178.174.102
+	  192.178.174.113
+	  192.178.174.100
+	  192.178.174.138
+	  192.178.174.101
+
+Non-authoritative answer:
+
+C:\Users\chini>tracert google.com
+Tracing route to google.com [192.178.174.139]
+over a maximum of 15 hops:
+
+  1     3 ms     *       11 ms  nitishkumar.mshome.net [192.168.137.1] 
+  2  nitishkumar.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+
+C:\Users\chini>getmac
+Physical Address    Transport Name                                            
+=================== ==========================================================
+B0-47-E9-77-91-F6   \Device\Tcpip_{481D9976-01C2-473F-AFD7-3EB1D7677250}      
+D4-93-90-44-99-57   Media disconnected                                        
+B0-47-E9-77-91-FA   Media disconnected
